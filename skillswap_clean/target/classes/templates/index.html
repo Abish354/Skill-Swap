@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>SkillSwap - Exchange Skills, Grow Together</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+    <style>
+        :root { --rust:#C85A2E; --cream:#FDF6EE; --amber:#E8A838; --sage:#5E7C60; }
+        body { font-family:'DM Sans',sans-serif; background:var(--cream); }
+        h1,h2,h3 { font-family:'Playfair Display',serif; }
+        .navbar { background:#fff; border-bottom:2px solid var(--rust); }
+        .navbar-brand { font-family:'Playfair Display',serif; font-size:1.5rem; color:var(--rust)!important; font-weight:700; }
+        .btn-primary { background:var(--rust); border-color:var(--rust); }
+        .btn-primary:hover { background:#a8461f; border-color:#a8461f; }
+        .btn-outline-primary { color:var(--rust); border-color:var(--rust); }
+        .btn-outline-primary:hover { background:var(--rust); border-color:var(--rust); }
+        .hero { background:linear-gradient(135deg,var(--rust) 0%,#8B3A1E 100%); color:#fff; padding:100px 0; }
+        .feature-card { background:#fff; border-radius:16px; padding:2rem; box-shadow:0 4px 20px rgba(0,0,0,.08); border:1px solid #f0e8df; }
+        .stat { font-family:'Playfair Display',serif; font-size:3rem; color:var(--rust); font-weight:700; }
+    </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="/">&#x21C4; SkillSwap</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item"><a class="nav-link" href="/browse">Browse Skills</a></li>
+            </ul>
+            <div class="d-flex gap-2">
+                <a href="/login" class="btn btn-outline-primary btn-sm">Sign In</a>
+                <a href="/register" class="btn btn-primary btn-sm">Get Started</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<section class="hero text-center">
+    <div class="container">
+        <h1 class="display-4 fw-bold mb-3">Exchange Skills,<br/>Grow Together</h1>
+        <p class="lead mb-4 opacity-75">Trade what you know for what you want to learn. No money needed.</p>
+        <a href="/register" class="btn btn-light btn-lg me-2">Start Swapping</a>
+        <a href="/browse" class="btn btn-outline-light btn-lg">Browse Skills</a>
+    </div>
+</section>
+
+<section class="py-5 text-center bg-white">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-4"><div class="stat">500+</div><p class="text-muted">Skills Available</p></div>
+            <div class="col-md-4"><div class="stat">1,200+</div><p class="text-muted">Successful Swaps</p></div>
+            <div class="col-md-4"><div class="stat">800+</div><p class="text-muted">Active Members</p></div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">How It Works</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="feature-card text-center">
+                    <div class="fs-1 mb-3">&#x1F4CB;</div>
+                    <h5>1. List Your Skills</h5>
+                    <p class="text-muted">Share what you can teach and what you want to learn.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="feature-card text-center">
+                    <div class="fs-1 mb-3">&#x1F50D;</div>
+                    <h5>2. Find a Match</h5>
+                    <p class="text-muted">Browse others who offer what you need.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="feature-card text-center">
+                    <div class="fs-1 mb-3">&#x21C4;</div>
+                    <h5>3. Swap &amp; Learn</h5>
+                    <p class="text-muted">Connect, teach each other, and grow together.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="bg-dark text-white text-center py-4 mt-5">
+    <p class="mb-0">&copy; 2024 SkillSwap. Built with Spring Boot &amp; Thymeleaf.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

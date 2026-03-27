@@ -1,0 +1,329 @@
+/* ======= SkillSwap Global Styles ======= */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+:root {
+  --cream: #F5F0E8;
+  --warm-white: #FDFBF7;
+  --charcoal: #1C1C1C;
+  --rust: #C85A2E;
+  --amber: #E8A838;
+  --sage: #5E7C60;
+  --muted: #7A7265;
+  --border: #DDD5C8;
+  --success: #5E7C60;
+  --danger: #C0392B;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--warm-white);
+  color: var(--charcoal);
+}
+
+/* Navbar */
+.navbar {
+  background: var(--warm-white);
+  border-bottom: 1px solid var(--border);
+  padding: 1rem 0;
+}
+
+.navbar-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: var(--charcoal) !important;
+  letter-spacing: -0.03em;
+}
+
+.navbar-brand span { color: var(--rust); }
+
+.nav-link {
+  color: var(--muted) !important;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.nav-link:hover { color: var(--charcoal) !important; }
+
+/* Buttons */
+.btn-primary {
+  background: var(--rust);
+  border-color: var(--rust);
+  color: white;
+  font-weight: 600;
+  border-radius: 2px;
+  padding: 0.5rem 1.2rem;
+}
+
+.btn-primary:hover, .btn-primary:focus {
+  background: #A84520;
+  border-color: #A84520;
+  color: white;
+}
+
+.btn-outline-dark {
+  border-color: var(--charcoal);
+  color: var(--charcoal);
+  font-weight: 500;
+  border-radius: 2px;
+}
+
+.btn-outline-dark:hover {
+  background: var(--charcoal);
+  color: white;
+}
+
+.btn-success {
+  background: var(--sage);
+  border-color: var(--sage);
+  border-radius: 2px;
+}
+
+.btn-outline-secondary {
+  border-radius: 2px;
+  font-size: 0.85rem;
+}
+
+/* Cards */
+.card {
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: white;
+  box-shadow: none;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.06); }
+
+.card-header {
+  background: var(--cream);
+  border-bottom: 1px solid var(--border);
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+}
+
+/* Avatars */
+.avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: white;
+  flex-shrink: 0;
+}
+
+.avatar-sm {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.75rem;
+  color: white;
+  background: var(--rust);
+  margin-right: 0.3rem;
+}
+
+.avatar-lg {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 1.8rem;
+  color: white;
+}
+
+/* Skill Pills */
+.skill-pill {
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  border-radius: 2px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  margin: 0.15rem;
+}
+
+.skill-offer {
+  background: rgba(94,124,96,0.12);
+  color: var(--sage);
+  border: 1px solid rgba(94,124,96,0.3);
+}
+
+.skill-want {
+  background: rgba(200,90,46,0.1);
+  color: var(--rust);
+  border: 1px solid rgba(200,90,46,0.25);
+}
+
+/* Badges */
+.badge-warning { background: var(--amber); color: var(--charcoal); }
+.badge-success { background: var(--sage); color: white; }
+.badge-danger { background: var(--danger); color: white; }
+.badge-info { background: #4A7FA5; color: white; }
+
+/* Headings */
+.page-title {
+  font-family: 'Playfair Display', serif;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.section-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--rust);
+}
+
+/* Stats */
+.stat-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.stat-number {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--rust);
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 0.2rem;
+}
+
+/* Forms */
+.form-control, .form-select {
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  background: white;
+  color: var(--charcoal);
+  padding: 0.6rem 0.9rem;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--rust);
+  box-shadow: 0 0 0 3px rgba(200,90,46,0.12);
+}
+
+.form-label {
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: var(--charcoal);
+}
+
+/* Alert */
+.alert {
+  border-radius: 2px;
+  border: none;
+  font-size: 0.9rem;
+}
+
+.alert-success { background: rgba(94,124,96,0.12); color: var(--sage); }
+.alert-danger { background: rgba(200,90,46,0.1); color: var(--rust); }
+.alert-info { background: rgba(74,127,165,0.1); color: #4A7FA5; }
+.alert-warning { background: rgba(232,168,56,0.15); color: #c08000; }
+
+/* Hero Section */
+.hero-section {
+  background: var(--cream);
+  padding: 5rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: rgba(200,90,46,0.05);
+}
+
+/* User Card */
+.user-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+  height: 100%;
+}
+
+.user-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  border-color: var(--rust);
+}
+
+/* Search Bar */
+.search-bar {
+  background: var(--cream);
+  border: 2px solid var(--border);
+  border-radius: 4px;
+  padding: 0.7rem 1rem;
+  font-size: 1rem;
+  width: 100%;
+}
+
+.search-bar:focus {
+  outline: none;
+  border-color: var(--rust);
+  background: white;
+}
+
+/* Swap Cards */
+.swap-card {
+  border-left: 4px solid var(--border);
+}
+
+.swap-card.pending { border-left-color: var(--amber); }
+.swap-card.accepted { border-left-color: var(--sage); }
+.swap-card.completed { border-left-color: #4A7FA5; }
+.swap-card.rejected { border-left-color: var(--danger); }
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-in {
+  animation: fadeIn 0.5s ease both;
+}
+
+/* Utilities */
+.text-rust { color: var(--rust) !important; }
+.text-muted-warm { color: var(--muted) !important; }
+.bg-cream { background: var(--cream) !important; }
+.border-warm { border-color: var(--border) !important; }
+.font-serif { font-family: 'Playfair Display', serif; }
+
+footer {
+  background: var(--charcoal);
+  color: rgba(255,255,255,0.5);
+  padding: 2rem 0;
+  margin-top: 4rem;
+}
+
+footer a { color: rgba(255,255,255,0.7); text-decoration: none; }
+footer .brand { color: white; font-family: 'Playfair Display', serif; font-weight: 900; }
+footer .brand span { color: var(--rust); }
